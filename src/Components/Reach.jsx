@@ -83,7 +83,7 @@ const Reach = () => {
             name="email"
               type="email"
               placeholder="Enter Your email"
-              className="w-full p-3 text-sm outline-none "
+              className="w-full p-3 text-sm "
               required
             />
           </div>
